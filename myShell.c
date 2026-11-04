@@ -39,7 +39,7 @@ int main(int argc, char *argv[], char *envp[])
     char path[256];
     char input[4096];
 
-    mypath = getenv("MYPATH");
+    mypath = getenv("PWD");
     if (mypath == NULL)
     {
         mypath = "/bin";
@@ -48,6 +48,7 @@ int main(int argc, char *argv[], char *envp[])
     myprompt = getenv("MYPROMPT");
     if (myprompt == NULL)
     {
+        printf("Welcome to Noar Shell, the super duper amazing shell!\n");
         myprompt = "> ";
     }
     do
